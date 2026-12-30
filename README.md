@@ -4,7 +4,7 @@
 - 👯 I’m looking to collaborate on a niche trivia app.
 -->
 
-[![Maintainer](https://img.shields.io/badge/maintainer-sql--query--anonymizer-blue?logo=pypi)](https://pypi.org/project/sql-query-anonymizer/) [![Maintainer](https://img.shields.io/badge/maintainer-wordle--words-blue?logo=pypi)](https://pypi.org/project/wordle-words/) [![Maintainer](https://img.shields.io/badge/maintainer-pythodds-blue?logo=pypi)](https://pypi.org/project/pythodds/) [![Maintainer](https://img.shields.io/badge/maintainer-wordup-blue?logo=pypi)](https://pypi.org/project/wordup/)
+[![Maintainer](https://img.shields.io/badge/maintainer-sql--query--anonymizer-blue?logo=pypi)](https://pypi.org/project/sql-query-anonymizer/) [![Maintainer](https://img.shields.io/badge/maintainer-wordle--words-blue?logo=pypi)](https://pypi.org/project/wordle-words/) [![Maintainer](https://img.shields.io/badge/maintainer-pythodds-blue?logo=pypi)](https://pypi.org/project/pythodds/) [![Maintainer](https://img.shields.io/badge/maintainer-wordup-blue?logo=pypi)](https://pypi.org/project/wordup/) [![Maintainer](https://img.shields.io/badge/maintainer-sentenceware-blue?logo=pypi)](https://pypi.org/project/sentenceware/)
 
 [![My Skills](https://skillicons.dev/icons?i=azure,bitbucket,django,docker,flask,git,github,linkedin,mongodb,mysql,regex,pkl,py,powershell,vscode,windows&perline=8)](https://skillicons.dev)
 <!--
